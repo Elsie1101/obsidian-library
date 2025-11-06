@@ -1,0 +1,2 @@
+1.volatile 挥发物，易变的  <br>Maybe I wouldn't use the term vibrating in this context, Perhaps "moving" or "volatility" is more appropriate. "there was a lot of volatility in the stock market"   股市形容<br>Volatile just means how quickly things fluctuate. So sometimes people would say "his emotions are very volatile" so say he is emotionally unstable易变只是指事情变化的速度有多快。所以有时人们会说“他的情绪非常不稳定”，所以说他情绪不稳定
+2.fluctuate.v.变换，波动
